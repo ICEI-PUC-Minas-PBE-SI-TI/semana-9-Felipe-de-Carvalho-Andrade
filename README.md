@@ -9,8 +9,44 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+### Cards de Produtos
+<p align="center">
+  <img src="public/images/cards.png" alt="Cards de Produtos" width="350"/>
+</p>
 
-<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+<p align="center">
+  <em>Figura 1: Exibição da listagem de cards de produtos renderizados dinamicamente via JavaScript.</em>
+</p>
 
-<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+---
+
+### Detalhes do Produto
+<p align="center">
+  <img src="public/images/detalhe.png" alt="Detalhes do Produto" width="350"/>
+</p>
+
+<p align="center">
+  <em>Figura 2: Visualização das informações detalhadas do produto após a interação com o botão.</em>
+</p>
+
+---
+
+### Interface Completa
+<p align="center">
+  <img src="public/images/pagina.png" alt="Interface Completa" width="350"/>
+</p>
+
+<p align="center">
+  <em>Figura 3: Visão geral da página com os filtros de busca e categorias funcionando.</em>
+</p>
+
+---
+
+### Console do Navegador
+<p align="center">
+  <img src="public/images/console.png" alt="Console do Navegador" width="350"/>
+</p>
+
+<p align="center">
+  <em>Figura 4: Logs do sistema demonstrando a captura de data-ids via querySelectorAll e eventos de filtro.</em>
+</p>
