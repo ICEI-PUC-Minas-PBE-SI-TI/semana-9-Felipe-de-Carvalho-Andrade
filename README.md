@@ -4,8 +4,8 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Felipe de Carvalho Andrade
+- Matrícula: 902883
 
 ## Prints do trabalho
 
